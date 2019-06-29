@@ -14,4 +14,4 @@ This release drops compatibility with Julia v0.6. It is compatible with Julia v1
 
 #### Enhancements
 
-* 
+* parameterized matrix type in `IntervalMatrix` ([#16](https://github.com/JuliaReach/IntervalMatrices.jl/pull/16))
