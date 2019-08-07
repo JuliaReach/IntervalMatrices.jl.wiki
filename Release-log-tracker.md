@@ -11,6 +11,7 @@ This release drops compatibility with Julia v0.6. It is compatible with Julia v1
 * membership test of a scalar matrix in an interval interval matrix ([#31](https://github.com/JuliaReach/IntervalMatrices.jl/pull/31))
 * function to sample a concrete matrix from an interval matrix ([#29](https://github.com/JuliaReach/IntervalMatrices.jl/pull/29))
 * interval multiplication with interval matrix ([#35](https://github.com/JuliaReach/IntervalMatrices.jl/pull/35))
+* `correction_hull` function (not exported) ([#32](https://github.com/JuliaReach/IntervalMatrices.jl/pull/32))
  
 #### Bug fixes
 
