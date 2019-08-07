@@ -18,3 +18,5 @@ This release drops compatibility with Julia v0.6. It is compatible with Julia v1
 #### Enhancements
 
 * parameterized matrix type in `IntervalMatrix` ([#16](https://github.com/JuliaReach/IntervalMatrices.jl/pull/16))
+* faster `expm_overapproximation` ([#19](https://github.com/JuliaReach/IntervalMatrices.jl/pull/19))
+* faster `quadratic_expansion` ([#18](https://github.com/JuliaReach/IntervalMatrices.jl/pull/18))
