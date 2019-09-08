@@ -1,0 +1,1 @@
+- [Numerical linear algebra using interval arithmetic](https://tel.archives-ouvertes.fr/tel-00680352/document). Hong Diep Nhuyen. THÈSE en vue de l’obtention du grade de Docteur de l’École Normale Supérieure de Lyon - Université de Lyon (2011).
