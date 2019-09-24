@@ -18,4 +18,4 @@ Here we collect the new features, bug fixes, etc. for the next release.
 
 #### Enhancements
 
-* 
+* documentation improvements ([#54](https://github.com/JuliaReach/IntervalMatrices.jl/pull/54))
