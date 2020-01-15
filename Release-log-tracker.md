@@ -17,4 +17,4 @@ Here we collect the new features, bug fixes, etc. for the next release.
 
 #### Enhancements
 
-* 
+* Add error message in assertion ([#61](https://github.com/JuliaReach/IntervalMatrices.jl/pull/61))
