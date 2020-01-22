@@ -9,7 +9,8 @@ Here we collect the new features, bug fixes, etc. for the next release.
 
 #### Features
 
-* 
+* Improve exponential remainder estimation ([#71](https://github.com/JuliaReach/IntervalMatrices.jl/pull/71))
+
 
 #### Bug fixes
 
