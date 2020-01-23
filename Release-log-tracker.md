@@ -15,7 +15,7 @@ Here we collect the new features, bug fixes, etc. for the next release.
 
 #### Bug fixes
 
-* 
+* Fix precedence in `correction_hull` ([#74](https://github.com/JuliaReach/IntervalMatrices.jl/pull/74))
 
 #### Enhancements
 
