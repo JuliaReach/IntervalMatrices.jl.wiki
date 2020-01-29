@@ -5,7 +5,7 @@ Here we collect the new features, bug fixes, etc. for the next release.
 
 #### Breaking changes
 
-* 
+* Rename `expm_..` functions to `exp_..` functions, following the convention in Base ([#104](https://github.com/JuliaReach/IntervalMatrices.jl/pull/104))
 
 #### Features
 
