@@ -6,6 +6,7 @@ Here we collect the new features, bug fixes, etc. for the next release.
 #### Breaking changes
 
 * Rename `expm_..` functions to `exp_..` functions, following the convention in Base ([#104](https://github.com/JuliaReach/IntervalMatrices.jl/pull/104))
+* `rand` with one argument, as in `rand(IntervalMatrix, n)`, now returns a square `n x n` interval matrix ([#106](https://github.com/JuliaReach/IntervalMatrices.jl/pull/106))
 
 #### Features
 
