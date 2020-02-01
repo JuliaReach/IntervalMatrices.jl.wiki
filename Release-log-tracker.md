@@ -20,3 +20,4 @@ Here we collect the new features, bug fixes, etc. for the next release.
 #### Enhancements
 
 * Faster `square` function, using `IntervalArithmetic.pow` for faster evaluation of the power of an interval ([#92](https://github.com/JuliaReach/IntervalMatrices.jl/pull/92))
+* Added `undef` initializer ([#103](https://github.com/JuliaReach/IntervalMatrices.jl/pull/103))
