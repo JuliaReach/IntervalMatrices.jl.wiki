@@ -15,7 +15,8 @@ Here we collect the new features, bug fixes, etc. for the next release.
 * Add generic quadratic expansion, `αA + βA^2`, where `A` is an interval matrix and `α` and `β` are scalars ([#91](https://github.com/JuliaReach/IntervalMatrices.jl/pull/91))
 * Add `scale` and in-place `scale!` functions for interval matrices ([#105](https://github.com/JuliaReach/IntervalMatrices.jl/pull/105))
 * New interval matrix constructor from center and radii matrices ([#107](https://github.com/JuliaReach/IntervalMatrices.jl/pull/107))
- 
+* New constructor for identity interval matrices, `IntervalMatrix(Interval(1)*I, n)` ([#102](https://github.com/JuliaReach/IntervalMatrices.jl/pull/102))
+
 #### Bug fixes
 
 *
