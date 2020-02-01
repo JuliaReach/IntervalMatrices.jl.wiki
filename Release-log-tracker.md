@@ -12,6 +12,7 @@ Here we collect the new features, bug fixes, etc. for the next release.
 
 * Function `square` to take the exact matrix square ([#80](https://github.com/JuliaReach/IntervalMatrices.jl/pull/80))
 * Overload sum and product between interval matrices and `AbstractMatrix` ([#97](https://github.com/JuliaReach/IntervalMatrices.jl/pull/97))
+* Add generic quadratic expansion, `αA + βA^2`, where `A` is an interval matrix and `α` and `β` are scalars ([#91](https://github.com/JuliaReach/IntervalMatrices.jl/pull/91))
 
 #### Bug fixes
 
