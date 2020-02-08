@@ -21,3 +21,7 @@ Here we collect the new features, bug fixes, etc. for the next release.
 
 * Use `square` in `exp_overapproximation` ([#115](https://github.com/JuliaReach/IntervalMatrices.jl/pull/115))
 * Faster `opnorm` ([#125](https://github.com/JuliaReach/IntervalMatrices.jl/pull/125))
+
+#### Internal changes
+
+* Simplify constructor usages ([#124](https://github.com/JuliaReach/IntervalMatrices.jl/pull/124))
