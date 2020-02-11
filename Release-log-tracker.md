@@ -10,7 +10,7 @@ Here we collect the new features, bug fixes, etc. for the next release.
 #### Features
 
 * Add inclusion between interval matrices ([#113](https://github.com/JuliaReach/IntervalMatrices.jl/pull/113))
-* Implement scaling-and-squaring method ([#118](https://github.com/JuliaReach/IntervalMatrices.jl/pull/118))
+* Implement scaling-and-squaring method ([#118](https://github.com/JuliaReach/IntervalMatrices.jl/pull/118), [#122](https://github.com/JuliaReach/IntervalMatrices.jl/pull/122))
 * Add `IntervalMatrixPower` wrapper ([#121](https://github.com/JuliaReach/IntervalMatrices.jl/pull/121))
 * Use `IntervalMatrixPower` wrapper in matrix exponential ([#123](https://github.com/JuliaReach/IntervalMatrices.jl/pull/123))
 
