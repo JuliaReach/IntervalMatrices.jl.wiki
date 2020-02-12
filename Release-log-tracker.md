@@ -15,6 +15,7 @@ Here we collect the new features, bug fixes, etc. for the next release.
 * Use `IntervalMatrixPower` wrapper in matrix exponential ([#123](https://github.com/JuliaReach/IntervalMatrices.jl/pull/123))
 * Add `similar` constructor ([#128](https://github.com/JuliaReach/IntervalMatrices.jl/pull/128))
 * Add `intersect` ([#129](https://github.com/JuliaReach/IntervalMatrices.jl/pull/129))
+* Add interval matrix constructor from scalar matrix ([#142](https://github.com/JuliaReach/IntervalMatrices.jl/pull/142))
 
 #### Bug fixes
 
