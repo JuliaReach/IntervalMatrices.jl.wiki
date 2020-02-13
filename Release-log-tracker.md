@@ -16,6 +16,7 @@ Here we collect the new features, bug fixes, etc. for the next release.
 * Add `similar` constructor ([#128](https://github.com/JuliaReach/IntervalMatrices.jl/pull/128))
 * Add `intersect` ([#129](https://github.com/JuliaReach/IntervalMatrices.jl/pull/129))
 * Add interval matrix constructor from scalar matrix ([#142](https://github.com/JuliaReach/IntervalMatrices.jl/pull/142))
+* Implement Horner scheme ([#144](https://github.com/JuliaReach/IntervalMatrices.jl/pull/144))
 
 #### Bug fixes
 
