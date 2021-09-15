@@ -1,5 +1,17 @@
-- [Numerical linear algebra using interval arithmetic](https://tel.archives-ouvertes.fr/tel-00680352/document). Hong Diep Nhuyen. THÈSE en vue de l’obtention du grade de Docteur de l’École Normale Supérieure de Lyon - Université de Lyon (2011).
+## Eigenvalues
 
+- [Bounding the eigenvectors of symmetric interval matrices](https://onlinelibrary.wiley.com/doi/abs/10.1002/zamm.19920720313). Dr. N. P. Seif  S. Hashem  Prof. Dr. A. S. Deif.
+- [On the range of eigenvalues of an interval matrix](https://www.researchgate.net/publication/225762779_On_the_range_of_eigenvalues_of_an_interval_matrix). Jiri Rohn Assem Deif Assem Deif.
+- [Eigenvalues of symmetric interval matrices](https://is.cuni.cz/webapps/zzp/download/130140893/?lang=cs). Nikolay Stoyanov Kaleyski
+- [Computing the range of real eigenvalues of an interval
+matrix](https://www.ensta-bretagne.fr/jaulin/swim08_hladik.pdf). Milan Hladik & David Daney.
+- [Bounds on Eigenvalues of Interval Matrices](http://uivtx.cs.cas.cz/~rohn/publist/97.pdf). Rohn, J.
+- Hartman, David, Milan Hladík, and David Říha. "Computing the spectral decomposition of interval matrices and a study on interval matrix power." arXiv preprint arXiv:1912.05275 (2019). [pdf](https://arxiv.org/pdf/1912.05275.pdf)
+- Package https://github.com/dpsanders/IntervalEigenvalues.jl
+
+## Others (sort me!)
+
+- [Numerical linear algebra using interval arithmetic](https://tel.archives-ouvertes.fr/tel-00680352/document). Hong Diep Nhuyen. THÈSE en vue de l’obtention du grade de Docteur de l’École Normale Supérieure de Lyon - Université de Lyon (2011).
 - https://arxiv.org/pdf/1712.09940.pdf (rank)
 - https://arxiv.org/pdf/1809.03736.pdf (determinant)
 - https://www.sciencedirect.com/science/article/abs/pii/S0024379517306481 (inverse)
