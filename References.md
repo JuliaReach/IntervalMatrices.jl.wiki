@@ -9,6 +9,10 @@ matrix](https://www.ensta-bretagne.fr/jaulin/swim08_hladik.pdf). Milan Hladik & 
 - Hartman, David, Milan Hladík, and David Říha. "Computing the spectral decomposition of interval matrices and a study on interval matrix power." arXiv preprint arXiv:1912.05275 (2019). [pdf](https://arxiv.org/pdf/1912.05275.pdf)
 - Package https://github.com/dpsanders/IntervalEigenvalues.jl
 
+## Determinants
+
+- https://arxiv.org/pdf/1809.03736.pdf
+
 ## Others (sort me!)
 
 - [Numerical linear algebra using interval arithmetic](https://tel.archives-ouvertes.fr/tel-00680352/document). Hong Diep Nhuyen. THÈSE en vue de l’obtention du grade de Docteur de l’École Normale Supérieure de Lyon - Université de Lyon (2011).
