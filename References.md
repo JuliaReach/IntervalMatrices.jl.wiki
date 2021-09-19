@@ -1,3 +1,7 @@
+## Linear systems
+
+- Inner estimation of interval linear systems [article](https://link.springer.com/chapter/10.1007/978-3-642-15956-5_2)
+
 ## Eigenvalues
 
 - [Bounding the eigenvectors of symmetric interval matrices](https://onlinelibrary.wiley.com/doi/abs/10.1002/zamm.19920720313). Dr. N. P. Seif  S. Hashem  Prof. Dr. A. S. Deif.
