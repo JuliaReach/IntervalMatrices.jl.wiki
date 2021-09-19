@@ -1,3 +1,10 @@
+## Matrix multiplication
+
+- Rump, S. M. (2010, July). Verification methods: Rigorous results using floating-point arithmetic. In Proceedings of the 2010 International Symposium on Symbolic and Algebraic Computation (pp. 3-4). pdf
+
+- Ozaki, K., Ogita, T., Rump, S. M., & Oishi, S. I. (2012). Fast algorithms for floating-point interval matrix multiplication. Journal of Computational and Applied Mathematics, 236(7), 1795-1814. pdf
+
+
 ## Linear systems
 
 - Inner estimation of interval linear systems [article](https://link.springer.com/chapter/10.1007/978-3-642-15956-5_2)
