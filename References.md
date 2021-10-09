@@ -39,7 +39,7 @@ matrix](https://www.ensta-bretagne.fr/jaulin/swim08_hladik.pdf). Milan Hladik & 
 
 ## Rank
 
-- https://arxiv.org/pdf/1712.09940.pdf
+- Rubei, Elena. "On rank range of interval matrices." Linear Algebra and its Applications 561 (2019): 81-97. [arxiv](https://arxiv.org/pdf/1712.09940.pdf)
 
 ## Inverse
 
