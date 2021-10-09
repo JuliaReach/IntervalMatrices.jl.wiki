@@ -20,7 +20,7 @@
 
 ## Linear systems
 
-- Inner estimation of interval linear systems [article](https://link.springer.com/chapter/10.1007/978-3-642-15956-5_2)
+- Shary, Sergey P. "A new method for inner estimation of solution sets to interval linear systems." Modeling, Design, and Simulation of Systems with Uncertainties. Springer, Berlin, Heidelberg, 2011. 21-42. [article](https://link.springer.com/chapter/10.1007/978-3-642-15956-5_2)
 
 ## Eigenvalues
 
@@ -35,8 +35,7 @@ matrix](https://www.ensta-bretagne.fr/jaulin/swim08_hladik.pdf). Milan Hladik & 
 
 ## Determinants
 
-- https://arxiv.org/pdf/1809.03736.pdf
-- https://arxiv.org/pdf/1809.03736.pdf
+- Horáček, Jaroslav, Milan Hladík, and Josef Matějka. "Determinants of interval matrices." arXiv preprint arXiv:1809.03736 (2018). [arxiv](https://arxiv.org/pdf/1809.03736.pdf)
 
 ## Rank
 
