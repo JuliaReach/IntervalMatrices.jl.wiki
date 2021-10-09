@@ -43,8 +43,7 @@ matrix](https://www.ensta-bretagne.fr/jaulin/swim08_hladik.pdf). Milan Hladik & 
 
 ## Inverse
 
-- https://www.sciencedirect.com/science/article/abs/pii/S0024379517306481
-
+- Rohn, Jiri, and Sergey P. Shary. "Interval matrices: Regularity generates singularity." Linear Algebra and its Applications 540 (2018): 149-159. [article](https://www.sciencedirect.com/science/article/abs/pii/S0024379517306481)
 
 ## Theses
 
