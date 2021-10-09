@@ -1,3 +1,16 @@
+## Matrix exponentiation
+
+- Goldsztejn, Alexandre, and Arnold Neumaier. "On the Exponentiation of Interval Matrices." (2009).
+
+- Frommer, Andreas, and Behnam Hashemi. "Computing enclosures for the matrix exponential." SIAM Journal on Matrix Analysis and Applications 41.4 (2020): 1674-1703. [article]()
+
+- Hartman, D., Hladík, M., & Říha, D. (2021). Computing the spectral decomposition of interval matrices and a study on interval matrix powers. Applied Mathematics and Computation, 403, 126174.
+
+- Miyajima, Shinya. "Computing Enclosures for the Matrix Mittag–Leffler Function." Journal of Scientific Computing 87.2 (2021): 1-22.
+
+- Frommer, Andreas, and Behnam Hashemi. "Algorithms with automatic result verification for the matrix exponential." XXI Householder Symposium on Numerical Linear Algebra. 2020.
+
+
 ## Matrix multiplication
 
 - Rump, S. M. (2010, July). Verification methods: Rigorous results using floating-point arithmetic. In Proceedings of the 2010 International Symposium on Symbolic and Algebraic Computation (pp. 3-4). pdf
